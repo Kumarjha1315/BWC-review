@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg-console: #0b0e14;
+  --bg-recess: #06080c;
+  --bg-panel: #131822;
+  --bg-elevated: #1a2130;
+  --border-hairline: #263042;
+  --text-primary: #e6ecf5;
+  --text-muted: #8b98ad;
+  --accent-amber: #d97706;
+  --accent-crimson: #dc2626;
+  --accent-emerald: #16a34a;
+  --accent-steel: #3b82f6;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: var(--bg-console);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* High contrast accessibility toggle */
+.high-contrast {
+  --bg-console: #050608;
+  --bg-recess: #000000;
+  --bg-panel: #0f131a;
+  --bg-elevated: #171e2b;
+  --border-hairline: #475569;
+  --text-primary: #ffffff;
+  --text-muted: #cbd5e1;
+}
+
+/* Subtle custom scrollbars for forensic console panes */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263042;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #38465e;
+}
+
+/* Range input styling for drift & scrubber controls */
+input[type="range"].console-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].console-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #263042;
+}
+
+input[type="range"].console-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 16px;
+  margin-top: -6px;
+  border-radius: 2px;
+  background: #e6ecf5;
+  border: 1px solid #0b0e14;
+}
+
+input[type="range"].console-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #263042;
+}
+
+input[type="range"].console-slider::-moz-range-thumb {
+  width: 12px;
+  height: 16px;
+  border-radius: 2px;
+  background: #e6ecf5;
+  border: 1px solid #0b0e14;
+}

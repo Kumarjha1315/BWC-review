@@ -1,0 +1,6 @@
+{
+  "name": "BWC Review: Internal Affairs",
+  "description": "A dark forensic console simulation where you review procedural first-person body-worn camera footage across 4 shifts and 16 cases, sync drifted multi-cam feeds, redact FOIA releases, and balance institutional pressure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
